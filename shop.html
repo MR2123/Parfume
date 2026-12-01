@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parfume.Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+
+        <div class="logo">
+
+            <h2>♧ Perfume.Shop</h2>
+
+        </div>
+
+    </header>
+
+     <nav>
+
+        <ul>
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html">Shop</a>
+            </li>
+
+            <li>
+                <a href="about.html">About Us</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+
+            <li>
+                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+      <main class="shop-main">
+
+        <section class="shop-heading">
+
+            <h1>Shop</h1>
+
+            <p>Browse our collection of perfumes.</p>
+
+        </section>
+
+          <section class="shop-content">
+
+
+            <!-- FILTERS -->
+
+            <aside class="filters">
+
+                <h3>Category</h3>
+
+                <div class="filter-options">
+
+                    <label>
+                        <input type="checkbox" name="category" value="Women">
+                        Women
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Men">
+                        Men
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="category" value="Unisex">
+                        Unisex
+                    </label>
+
+                </div>
+
+
+                <h3>Brand</h3>
+
+                <div class="filter-options">
+
+                    <label>
+                        <input type="checkbox" name="brand" value="Chanel">
+                        Chanel
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="brand" value="Dior">
+                        Dior
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="brand" value="YSL">
+                        YSL
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="brand" value="Lancome">
+                        Lancôme
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="brand" value="Versace">
+                        Versace
+                    </label>
+
+                </div>
+
+
+                <h3>Price</h3>
+
+                <div class="price-filter">
+
+                    <input
+                        type="range"
+                        id="price-range"
+                        min="50"
+                        max="150"
+                        value="150">
+
+                    <p>
+                        €50 – €<span id="price-value">150</span>
+                    </p>
+
+                </div>
+
+
+                <button type="button" id="apply-filter">
+                    Apply Filter
+                </button>
+
+            </aside>
+
+
+           
+
+            <div class="shop-products">
+
+
+               
+
+                <article class="shop-product"
+                    data-category="Women"
+                    data-brand="Chanel"
+                    data-price="129">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400"
+                        alt="Chanel No.5 perfume">
+
+                    <h3>Chanel No.5</h3>
+
+                    <p>€129.00</p>
+
+                    <button
+                        class="add-cart"
+                        data-name="Chanel No.5"
+                        data-price="129">
+
+                        Add to Cart
+
+                    </button>
+
+                </article>
+
+
+              
+
+                <article class="shop-product"
+                    data-category="Men"
+                    data-brand="Dior"
+                    data-price="119">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400"
+                        alt="Dior Sauvage perfume">
+
+                    <h3>Dior Sauvage</h3>
+
+                    <p>€119.00</p>
+
+                    <button
+                        class="add-cart"
+                        data-name="Dior Sauvage"
+                        data-price="119">
+
+
+                    </button>
+
+                </article>
+
+
+ 
+</body>
+</html>
