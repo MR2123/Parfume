@@ -89,24 +89,23 @@ cartButtons.forEach(function(button) {
 });
 
 
-// Marrim butonin Apply Filter
+
 
 let applyFilterButton = document.getElementById("apply-filter");
 
 
-// Marrim produktet
+
 
 let products = document.querySelectorAll(".shop-product");
 
 
-// Marrim shiritin e cmimit
+
 
 let priceRange = document.getElementById("price-range");
 
 let priceValue = document.getElementById("price-value");
 
 
-// Shfaqim cmimin kur levizim shiritin
 
 priceRange.addEventListener("input", function() {
 
@@ -115,13 +114,12 @@ priceRange.addEventListener("input", function() {
 });
 
 
-// Funksioni per filtrimin e produkteve
+
 
 applyFilterButton.addEventListener("click", function() {
 
 
-    // Marrim kategorite e zgjedhura
-
+    
     let selectedCategories = [];
 
     let categoryCheckboxes = document.querySelectorAll(
@@ -136,7 +134,7 @@ applyFilterButton.addEventListener("click", function() {
     }
 
 
-    // Marrim brendet e zgjedhura
+    
 
     let selectedBrands = [];
 
@@ -152,12 +150,12 @@ applyFilterButton.addEventListener("click", function() {
     }
 
 
-    // Marrim cmimin maksimal
+    
 
     let maximumPrice = Number(priceRange.value);
 
 
-    // Kontrollojme secilin produkt
+    
 
     for (let i = 0; i < products.length; i++) {
 
@@ -171,7 +169,7 @@ applyFilterButton.addEventListener("click", function() {
         );
 
 
-        // Kontrollojme kategorine
+        
 
         let categoryMatches = false;
 
@@ -195,7 +193,7 @@ applyFilterButton.addEventListener("click", function() {
         }
 
 
-        // Kontrollojme brendin
+        
 
         let brandMatches = false;
 
@@ -219,7 +217,7 @@ applyFilterButton.addEventListener("click", function() {
         }
 
 
-        // Kontrollojme cmimin
+        
 
         let priceMatches = false;
 
@@ -231,7 +229,7 @@ applyFilterButton.addEventListener("click", function() {
         }
 
 
-        // Shfaqim ose fshehim produktin
+        
 
         if (
             categoryMatches === true &&
