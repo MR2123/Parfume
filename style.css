@@ -1422,3 +1422,279 @@ nav {
         font-size: 8px;
     }
 }
+
+/*product-details*/
+
+
+body {
+    background-color: #E9EBD9;
+    color: #41482D;
+}
+
+header {
+    background-color: #41482D;
+}
+
+nav {
+    background-color: #D9DEC5;
+}
+
+nav a {
+    color: #41482D;
+}
+
+nav a:hover {
+    color: #747B4B;
+}
+
+.product-details {
+    background-color: #E9EBD9;
+}
+
+.product-info h1,
+.product-info h2 {
+    color: #41482D;
+}
+
+.product-image {
+    background-color: transparent;
+}
+
+.product-image img {
+    mix-blend-mode: multiply;
+}
+
+.quantity {
+    background-color: #F3F4E9;
+    border-color: #C7CCAE;
+}
+
+.quantity button {
+    color: #747B4B;
+}
+
+.add-cart,
+.favorite {
+    background-color: #747B4B;
+    color: white;
+}
+
+.add-cart:hover,
+.favorite:hover {
+    background-color: #41482D;
+}
+
+.tab-buttons .tab {
+    background-color: #D9DEC5;
+    color: #41482D;
+    border-color: #C7CCAE;
+}
+
+.tab-buttons .tab.active {
+    background-color: #41482D;
+    color: white;
+}
+
+.tab-content {
+    background-color: #F3F4E9;
+    border-color: #D1D6BB;
+    color: #41482D;
+}
+
+footer {
+    background-color: #41482D;
+    color: white;
+}
+
+
+
+
+body {
+    background-color: #E9EBD9;
+    color: #292D20;
+}
+
+header {
+    background-color: #41482D;
+    color: white;
+}
+
+nav {
+    background-color: #747B4B;
+}
+
+nav ul li a {
+    color: white;
+}
+
+nav ul li a:hover {
+    color: #D9DEC5;
+}
+
+nav ul li a.active {
+    color: white;
+    border-bottom-color: #D9DEC5;
+}
+
+.hero {
+    background-color: #E9EBD9;
+}
+
+.hero-text h1 {
+    color: #41482D;
+}
+
+.shop-button {
+    background-color: #41482D;
+    color: white;
+}
+
+.shop-button:hover {
+    background-color: #747B4B;
+}
+
+.services,
+.featured,
+.shop-page,
+main {
+    background-color: #E9EBD9;
+}
+
+.service,
+.product,
+.shop-product {
+    background-color: #F1F1E6;
+    border: 1px solid #D5D8C0;
+}
+
+.service i {
+    color: #747B4B;
+}
+
+.service h3,
+.product h3,
+.shop-product h3 {
+    color: #41482D;
+}
+
+.service p {
+    color: #62664E;
+}
+
+.filter-sidebar,
+.sidebar {
+    background-color: #F1F1E6;
+    border: 1px solid #D5D8C0;
+}
+
+.filter-group h3,
+.shop-heading h1 {
+    color: #41482D;
+}
+
+.filter-group label {
+    color: #292D20;
+}
+
+.filter-group input[type="checkbox"],
+.price-filter input[type="range"] {
+    accent-color: #747B4B;
+}
+
+.filter-button,
+.add-to-cart,
+#add-cart {
+    background-color: #41482D;
+    color: white;
+}
+
+.filter-button:hover,
+.add-to-cart:hover,
+#add-cart:hover {
+    background-color: #747B4B;
+}
+
+.product-details {
+    background-color: #E9EBD9;
+}
+
+.product-image {
+    background-color: #F1F1E6;
+}
+
+.product-info h1,
+.product-info h2 {
+    color: #41482D;
+}
+
+.quantity {
+    border-color: #C4C9A8;
+}
+
+.quantity button {
+    color: #747B4B;
+}
+
+#favorite {
+    color: #41482D;
+    border-color: #D5D8C0;
+    background-color: #F1F1E6;
+}
+
+#favorite.liked {
+    background-color: #41482D;
+    color: white;
+}
+
+.tab {
+    color: #41482D;
+}
+
+.tab.active {
+    border-bottom-color: #747B4B;
+    color: #41482D;
+}
+
+.tab-buttons {
+    border-bottom-color: #D5D8C0;
+}
+
+footer {
+    background-color: #41482D;
+    color: white;
+}
+
+footer p,
+.social-icons a {
+    color: white;
+}
+
+.social-icons a:hover {
+    color: #D9DEC5;
+}
+
+input,
+select,
+textarea {
+    border-color: #C4C9A8;
+    background-color: #F1F1E6;
+}
+
+.shop-product a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.shop-product a h3 {
+    color: #41482D;
+}
+
+.shop-product a:hover h3 {
+    color: #747B4B;
+}
+
+
+
+
+
+
