@@ -1,59 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parfume.Shop</title>
+
+    <title>Shop - Perfume.Shop</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
 </head>
+
 <body>
- <header>
+
+
+    <header>
 
         <div class="logo">
 
-            <h2>♧ Perfume.Shop</h2>
+            <i class="bi bi-bag-heart"></i>
+
+            <h2>Perfume.Shop</h2>
 
         </div>
 
     </header>
 
-     <nav>
+
+    
+
+    <nav>
 
         <ul>
 
-            <li>
-                <a href="index.html">Home</a>
-            </li>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="shop.html" class="active">Shop</a></li>
+
+            <li><a href="about.html">About Us</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li><a href="register.html">Register</a></li>
 
             <li>
-                <a href="shop.html">Shop</a>
-            </li>
-
-            <li>
-                <a href="about.html">About Us</a>
-            </li>
-
-            <li>
-                <a href="contact.html">Contact</a>
-            </li>
-
-            <li>
-                <a href="login.html">Login</a>
-            </li>
-
-            <li>
-                <a href="register.html">Register</a>
-            </li>
-
-            <li>
-                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+                <a href="cart.html">
+                    <i class="bi bi-cart3"></i>
+                    <span id="cart-count">0</span>
+                </a>
             </li>
 
         </ul>
 
     </nav>
 
-      <main class="shop-main">
+
+    <!-- MAIN SHOP -->
+
+    <main class="shop-page">
 
         <section class="shop-heading">
 
@@ -63,150 +73,400 @@
 
         </section>
 
-          <section class="shop-content">
+
+        <div class="shop-layout">
 
 
-            <!-- FILTERS -->
+        
 
-            <aside class="filters">
+            <aside class="filter-sidebar">
 
-                <h3>Category</h3>
+                <form id="filter-form">
 
-                <div class="filter-options">
+                    
 
-                    <label>
-                        <input type="checkbox" name="category" value="Women">
-                        Women
-                    </label>
+                    <div class="filter-group">
 
-                    <label>
-                        <input type="checkbox" name="category" value="Men">
-                        Men
-                    </label>
+                        <h3>Category</h3>
 
-                    <label>
-                        <input type="checkbox" name="category" value="Unisex">
-                        Unisex
-                    </label>
+                        <label>
+                            <input type="checkbox" name="category" value="Women">
+                            Women
+                        </label>
 
-                </div>
+                        <label>
+                            <input type="checkbox" name="category" value="Men">
+                            Men
+                        </label>
 
+                        <label>
+                            <input type="checkbox" name="category" value="Unisex">
+                            Unisex
+                        </label>
 
-                <h3>Brand</h3>
-
-                <div class="filter-options">
-
-                    <label>
-                        <input type="checkbox" name="brand" value="Chanel">
-                        Chanel
-                    </label>
-
-                    <label>
-                        <input type="checkbox" name="brand" value="Dior">
-                        Dior
-                    </label>
-
-                    <label>
-                        <input type="checkbox" name="brand" value="YSL">
-                        YSL
-                    </label>
-
-                    <label>
-                        <input type="checkbox" name="brand" value="Lancome">
-                        Lancôme
-                    </label>
-
-                    <label>
-                        <input type="checkbox" name="brand" value="Versace">
-                        Versace
-                    </label>
-
-                </div>
+                    </div>
 
 
-                <h3>Price</h3>
+                
 
-                <div class="price-filter">
+                    <div class="filter-group">
 
-                    <input
-                        type="range"
-                        id="price-range"
-                        min="50"
-                        max="150"
-                        value="150">
+                        <h3>Brand</h3>
 
-                    <p>
-                        €50 – €<span id="price-value">150</span>
-                    </p>
+                        <label>
+                            <input type="checkbox" name="brand" value="Chanel">
+                            Chanel
+                        </label>
 
-                </div>
+                        <label>
+                            <input type="checkbox" name="brand" value="Dior">
+                            Dior
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="brand" value="YSL">
+                            YSL
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="brand" value="Lancôme">
+                            Lancôme
+                        </label>
+
+                    </div>
 
 
-                <button type="button" id="apply-filter">
-                    Apply Filter
-                </button>
+                    
+
+                    <div class="filter-group price-filter">
+
+                        <h3>Price</h3>
+
+                        <input
+                            type="range"
+                            id="price-range"
+                            min="50"
+                            max="150"
+                            value="150"
+                            step="5"
+                        >
+
+                        <div class="price-values">
+
+                            <span>€50</span>
+
+                            <span id="price-value">€150</span>
+
+                        </div>
+
+                    </div>
+
+
+                   
+
+                    <button type="submit" class="filter-button">
+
+                        Apply Filter
+
+                    </button>
+
+                </form>
 
             </aside>
 
 
-           
+        
 
-            <div class="shop-products">
+            <section class="shop-products">
+
+                <div class="product-grid">
 
 
-               
+                   
 
-                <article class="shop-product"
-                    data-category="Women"
-                    data-brand="Chanel"
-                    data-price="129">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400"
-                        alt="Chanel No.5 perfume">
-
-                    <h3>Chanel No.5</h3>
-
-                    <p>€129.00</p>
-
-                    <button
-                        class="add-cart"
-                        data-name="Chanel No.5"
+                    <article class="shop-product"
+                        data-category="Women"
+                        data-brand="Chanel"
                         data-price="129">
 
-                        Add to Cart
+                        <img
+                            src="https://www.chanel.com/images/w_0.51%2Ch_0.51%2Cc_crop/q_auto%3Agood%2Cf_auto%2Cfl_lossy%2Cdpr_1.1/w_1920/n-5-eau-de-parfum-spray-3-4fl-oz--packshot-default-125530-9564912943134.jpg"
+                            alt="Chanel No.5 perfume">
 
-                    </button>
+                        <h3>Chanel No.5</h3>
 
-                </article>
+                        <p>€129.00</p>
+
+                        <button class="add-to-cart">
+
+                            Add to Cart
+
+                        </button>
+
+                    </article>
 
 
-              
+                
 
-                <article class="shop-product"
-                    data-category="Men"
-                    data-brand="Dior"
-                    data-price="119">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400"
-                        alt="Dior Sauvage perfume">
-
-                    <h3>Dior Sauvage</h3>
-
-                    <p>€119.00</p>
-
-                    <button
-                        class="add-cart"
-                        data-name="Dior Sauvage"
+                    <article class="shop-product"
+                        data-category="Men"
+                        data-brand="Dior"
                         data-price="119">
 
+                        <img
+                            src="https://www.perfumepoint.com.tr/dior-sauvage-edt-100-ml-erkek-parfum-dior-10099-17-B.jpg"
+                            alt="Dior Sauvage perfume">
 
-                    </button>
+                        <h3>Dior Sauvage</h3>
 
-                </article>
+                        <p>€119.00</p>
+
+                        <button class="add-to-cart">
+
+                            Add to Cart
+
+                        </button>
+
+                    </article>
 
 
- 
+                    
+
+                    <article class="shop-product"
+                        data-category="Women"
+                        data-brand="Lancôme"
+                        data-price="99">
+
+                        <img
+                            src="https://image-optimizer-reg.production.sephora-asia.net/images/product_images/1_Product_3614272629387-Lancome-Idole-Eau-De-Parfum-75ml_d6ddb609ffc3687023c36c1abec243cd12f2a4ce_1585733592.png"
+                            alt="Lancome Idole perfume">
+
+                        <h3>Lancôme Idôle</h3>
+
+                        <p>€99.00</p>
+
+                        <button class="add-to-cart">
+
+                            Add to Cart
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- VERSACE -->
+
+                    <article class="shop-product"
+                        data-category="Men"
+                        data-brand="Versace"
+                        data-price="109">
+
+                        <img
+                            src="https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/original/957312/K8pC2-dPpZ-957312_1.jpg"
+                            alt="Versace Eros perfume">
+
+                        <h3>Versace Eros</h3>
+
+                        <p>€109.00</p>
+
+                        <button class="add-to-cart">
+
+                            Add to Cart
+
+                        </button>
+
+                    </article>
+
+                    <article class="shop-product"
+    data-category="Women"
+    data-brand="YSL"
+    data-price="109">
+
+    <img src="https://images.openai.com/static-rsc-4/rHZaBISt7B0BT1OJDtW7D3elGY3mdsCtJIU8spznrs_BGN3oH2YBXOGEwyzNnJRflmZdabeD1YM_EzBUU6mrU9OSaAhS5hFK6u4URYHoWAmsh7iGZp9qjS0xoNNUOJ6dtWu0xQwIR6-U-rYeaZy96f8OgUnRyzOaidlQgj7nLWrkhbVpC6jmgzM2ir_nHu8u?purpose=fullsize" alt="YSL Libre">
+
+    <h3>YSL Libre</h3>
+
+    <p>€109.00</p>
+
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="Dior"
+    data-price="125">
+
+    <img src="https://images.openai.com/static-rsc-4/OGoj1yeuPWl9QALgoyWROo08Ciiu0PtXMxxbGiV-U__l3Q0KAfAxm6T9Q1V9mFG3bkObAw6b65bizaqKjzoqQdjolcpKXD1tQBVDQNw5sG-OhiFDqmfhOho2DF6LTdIxUyLLN6OjOfowFicF1gOVlfZ7_7i8ZKUbLIyweJrUBbaUisKMtqkS2m9pdkzuOkpI?purpose=fullsize" alt="Dior J'adore">
+
+    <h3>Dior J'adore</h3>
+
+    <p>€125.00</p>
+
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+
+<article class="shop-product"
+    data-category="Men"
+    data-brand="Chanel"
+    data-price="139">
+
+    <img src="https://images.openai.com/static-rsc-4/DLk6yMNn_7QI3u5doT5qn5RcmY67ErziGjbKBHxHiE561jXVLsMIJr8n5D5BXDJC5y1S-NCDCEljl94LZJgjMVF_BgdICwXxZyED2RruZAfcFROlaBQINWEfejg-8oWVsnh94VqhM8Jjuy0IxzI6BQLpfUD3ssARkd-9k7iTkzcKuHvWaQIwnWhW6K_Soges?purpose=fullsize" alt="Bleu de Chanel">
+
+    <h3>Bleu de Chanel</h3>
+
+    <p>€139.00</p>
+
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="Lancôme"
+    data-price="115">
+
+    <img src="https://images.openai.com/static-rsc-4/dxvFEXHsnsCXt-HFMo4iHdk4CT3JFjW-HqFU79XO3l9JNXigkosurjVuk4w_JMz4QTqilBN9JWcPyX9sVpm5BPlMRqmjG2H2c64UlJesY62oJNMmCwHHXecqfwjO_NXZFR2A1FBrunCQNJjSMqOKIXSEe1Nm-spd9N7NYsqwSWZvc6F_qFfA9x_ji01dpE8B?purpose=fullsize" alt="Lancome La Vie Est Belle">
+
+    <h3>La Vie Est Belle</h3>
+
+    <p>€115.00</p>
+
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="Chanel"
+    data-price="135">
+
+    <img src="https://images.openai.com/static-rsc-4/nJqrWfxZqelpFOpqzwOTUO-F7yeHzlIkqQkAfwrqdZAuetDGPdLfdPBPX9FSfyHAhGQTnNhoG87-KUBVEEIut6BW0yBBih0G_OGtd2kb24rduN2EuOgxN--T-yZ72CZJhtSl5UJVc7TXaT90sBLMt8JvNgqleleopX9wKaF9RHmNMJrY_gL2a16-dywQB_Vl?purpose=fullsize" alt="Chanel Coco Mademoiselle">
+
+    <h3>Chanel Coco Mademoiselle</h3>
+    <p>€135.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="Chanel"
+    data-price="125">
+
+    <img src="https://images.openai.com/static-rsc-4/Dsg4O_N9mOmCuEpyefhzoS81Ay4wxh7gzIHMCE2VglUGMyGouz8dsH1IU3YclsvD4CToyZ9uNrjKVvr1EzivA-KRWWW1K9--TKum2BWhgQchYD-LlmMQ3WmV0mHMVat0k-4DaQPfP62tv46Ua0uEFbxa6YiHSysFw9Rl9nLLUP6JQ9N_CynuhfPded0ouFIa?purpose=fullsize" alt="Chanel Chance">
+
+    <h3>Chanel Chance</h3>
+    <p>€125.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="Dior"
+    data-price="129">
+
+    <img src="https://images.openai.com/static-rsc-4/EN9xs7HY2oBcFwe3hU7oWbycDfdffo5vE9CjJR_9k8VMprPSh1fRqSjc7owZpjAI4IRl54yNLsccdbuVV-6XjJoF3Ox4HH6YQsZG9ectx9wqGeR4i7roXbRKG5p_JqOuA6A0i080y9WVZm5uNMehA59quxd4HbwqwZ37Sx-3-wysJYUFQlzcr3stbYRiMQw8?purpose=fullsize" alt="Dior Miss Dior">
+
+    <h3>Dior Miss Dior</h3>
+    <p>€129.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Men"
+    data-brand="Dior"
+    data-price="115">
+
+    <img src="https://images.openai.com/static-rsc-4/jkHkjGHnwDvpjPewSlZe88HcestqBlGdNeIK5yLcnGavoPwyxESa8MszVyY-Qjt92KIUgflG_kMkoNXglGv0uJ9g_keODvtDndLyriJDvCoEwv72lr1Soj8-0KQG8rK2CQuTq9nnjdJt4irQIDh086_vt68-gahzqaPFE6OW9LV35fo2h0BIjOud6qQqBWir?purpose=fullsize" alt="Dior Homme">
+
+    <h3>Dior Homme</h3>
+    <p>€115.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="YSL"
+    data-price="119">
+
+    <img src="https://images.openai.com/static-rsc-4/C2pi630-GexmYzbpHzhGZEsfisiOv2a15DUQVuZBfP47mtf56MSfYado6fJ1PxPfoyyYabDrTSj2kDMClZqhqWpMjnoyPmVsRHui85FLKo8UUpq0vTFkZdo2mMHm3D0wA8G4K6yxpvN-uiwRQo8kDIxXBvSqtPcH4BOz4y693ZtIOqD394I6tXRwEsW2Dfuo?purpose=fullsize" alt="YSL Black Opium">
+
+    <h3>YSL Black Opium</h3>
+    <p>€119.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Men"
+    data-brand="YSL"
+    data-price="125">
+
+    <img src="https://images.openai.com/static-rsc-4/aEQklq4BRztNorx5RtcSaB4ATz1QWww7Wyg3wiAuwblR5Q70qwQy2DKToAlr8JXZ2pS8-obpieoGSoO_m_uNHTwxpFrVjzdRzfaZ-fqOLfouW0bmfhzYM9UEcl2I_xu6ku5jPMoPGG-qCD2_reUe-VX1qHvEosqwB8mFgYNJ7iBzQV0tzV0PMjoBNGvexUhs?purpose=fullsize" alt="YSL Y">
+
+    <h3>YSL Y Eau de Parfum</h3>
+    <p>€125.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+<article class="shop-product"
+    data-category="Women"
+    data-brand="Lancôme"
+    data-price="99">
+
+    <img src="https://images.openai.com/static-rsc-4/nLuWQcVmIwTF0w9WuMCiBMp3QaHFH2Qn98zmu9C-T_uvsFmHf4MQC2aPLVINcAj6e3FOFh0qoJSyKPtkNb0MW7Pr1V5PODC31RpSxRr0iGf58R78DOqQ1eVV9vxK7YBRuI_7aFyxXJTgkFiXARxXdrAqlrjYCLfiecd3vPqmGHV5lINJwf2nm0P5y-2MQQQX?purpose=fullsize" alt="Lancome Tresor">
+
+    <h3>Lancôme Trésor</h3>
+    <p>€99.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+
+</article>
+
+
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <footer>
+
+        <p>
+            © <span id="year">2026</span> Perfume.Shop.
+            All rights reserved.
+        </p>
+
+        <div class="social-icons">
+
+            <a href="https://www.instagram.com/">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/">
+                <i class="bi bi-facebook"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="shop.js"></script>
+
 </body>
+
 </html>
