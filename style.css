@@ -2241,38 +2241,8 @@ nav ul li:last-child {
     display: flex;
     align-items: center;
     gap: 6px;
-/* Kodi i login page*/
+
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #F4F1E8;
-    color: #222;
-}
-
-
-header {
-    background-color: #454B2C;
-    color: white;
-    padding: 12px 25px;
-}
-
-.logo {
-    font-size: 20px;
-    font-weight: bold;
-}
-
-.logo span {
-    font-size: 24px;
-    margin-right: 5px;
-}
-
 
 nav {
     display: flex;
@@ -2326,46 +2296,323 @@ nav .cart {
 }
 
 
+/* Kodi i login page*/
 
-/*kodi i register */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E9EBD9;
+    color: black;
+}
 
-.register-page {
-    min-height: 650px;
-    background-color: #FFFFFF;
-    padding: 15px;
-    border-bottom: 1px solid #E3DFD2;
+header {
+    background-color: #41482D;
+    color: white;
+    padding: 10px 25px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 25px;
+    margin-right: 5px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #D9DEC5;
+    padding: 13px 20px;
+    border-bottom: 1px solid #E9EBD9;
 }
 
 .nav-menu {
+    position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
+    width: 100%;
 }
 
 .nav-menu a {
     text-decoration: none;
-    color: #222;
-    font-size: 14px;
+    color: #41482D;
+    font-size: 16px;
     font-weight: bold;
 }
 
 .nav-menu a:hover,
 .nav-menu .active {
-    color: #747C4A;
-    border-bottom: 2px solid #747C4A;
-    padding-bottom: 7px;
+    color: #747B4B;
+    border-bottom: 2px solid #747B4B;
+    padding-bottom: 6px;
 }
 
 .nav-menu .cart {
-    font-size: 22px;
-    color: #454B2C;
+    position: absolute;
+    right: 7%;
+    font-size: 24px;
+}
+
+.login-section {
+    width: 100%;
+    min-height: 620px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-image:
+        linear-gradient(
+            rgba(65, 72, 45, 0.08),
+            rgba(65, 72, 45, 0.08)
+        ),
+        url("Elegant Perfume Bottle with White Blossom.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 540px;
+    padding: 30px 38px;
+    background-color: rgba(243, 240, 228, 0.93);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(65, 72, 45, 0.15);
+}
+
+.login-box h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: black;
+}
+
+.welcome {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: black;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #D9DEC5;
+    border-radius: 9px;
+    padding: 13px;
+    margin-bottom: 13px;
+    background-color: #F3F4E9;
+}
+
+.input-box span {
+    margin-right: 12px;
+    font-size: 18px;
+    color: #41482D;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: #41482D;
+}
+
+.input-box button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #41482D;
+    font-size: 18px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 23px;
+    font-size: 14px;
+    gap: 10px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remember input {
+    accent-color: #747B4B;
+}
+
+.options a {
+    color: #747B4B;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-button {
+    width: 100%;
+    padding: 14px;
+    background-color: #41482D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: #747B4B;
+}
+
+.register-text {
+    margin-top: 22px;
+    font-size: 15px;
+}
+
+.register-text a {
+    color: #747B4B;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #41482D;
+}
+
+footer {
+    background-color: #41482D;
+    color: white;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.social {
+    display: flex;
+    gap: 18px;
+}
+
+.social a {
+    color: white;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 650px) {
+    .nav-menu {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .nav-menu a {
+        font-size: 13px;
+    }
+
+    .nav-menu .cart {
+        position: static;
+        font-size: 21px;
+    }
+
+    .login-section {
+        min-height: 580px;
+        padding: 25px 15px;
+    }
+
+    .login-box {
+        max-width: 450px;
+        padding: 25px 20px;
+    }
+
+    .login-box h1 {
+        font-size: 32px;
+    }
+
+    .options {
+        font-size: 12px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+main.login-section {
+    width: 100%;
+    max-width: none;
+    min-height: 750px;
+    margin: 0;
+    padding: 45px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:
+        linear-gradient(
+            rgba(65, 72, 45, 0.03),
+            rgba(65, 72, 45, 0.03)
+        ),
+        url("Elegant Perfume Bottle with White Blossom.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 540px;
+    padding: 30px 38px;
+    background-color: rgba(243, 240, 228, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(65, 72, 45, 0.12);
+    backdrop-filter: blur(3px);
+}
+
+@media screen and (max-width: 650px) {
+    main.login-section {
+        min-height: 620px;
+        padding: 25px 15px;
+    }
+
+    .login-box {
+        max-width: 450px;
+        padding: 25px 20px;
+    }
 }
 
 
-.login-section {
-    min-height: 590px;
+
+/*kodi i register */
+
+.register-page {
+    min-height: 650px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -2384,7 +2631,7 @@ nav .cart {
 
 .register-container h1 {
     text-align: center;
-    color: black;
+    color: #41482D;
     font-family: Georgia, serif;
     font-size: 30px;
     margin-bottom: 10px;
@@ -2392,7 +2639,7 @@ nav .cart {
 
 .register-subtitle {
     text-align: center;
-    color: black;
+    color: #747B4B;
     font-size: 14px;
     margin-bottom: 25px;
 }
@@ -2414,66 +2661,16 @@ nav .cart {
 }
 
 .register-input i {
-    color: black;
+    color: #41482D;
     font-size: 17px;
 }
 
 .register-input input {
-
-    background: linear-gradient(
-        135deg,
-        #F4F1E8,
-        #E7E5D5,
-        #F7F5EF
-    );
-}
-
-
-.login-box {
-    width: 100%;
-    max-width: 540px;
-    background-color: rgba(255, 255, 255, 0.65);
-    padding: 40px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 5px 20px rgba(69, 75, 44, 0.08);
-}
-
-.login-box h1 {
-    font-family: Georgia, serif;
-    font-size: 32px;
-    margin-bottom: 12px;
-    color: #454B2C;
-}
-
-.welcome {
-    font-size: 15px;
-    margin-bottom: 28px;
-}
-
-
-.input-box {
-    display: flex;
-    align-items: center;
-    border: 1px solid #D9D6C8;
-    border-radius: 7px;
-    padding: 12px;
-    margin-bottom: 12px;
-    background-color: #FAF9F5;
-}
-
-.input-box span {
-    margin-right: 12px;
-    font-size: 17px;
-    color: #454B2C;
-}
-
-.input-box input {
     width: 100%;
     border: none;
     outline: none;
     background: transparent;
-    color: black;
+    color: #41482D;
     font-size: 14px;
 }
 
@@ -2487,7 +2684,7 @@ nav .cart {
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 5px;
-    color: black;
+    color: #41482D;
     font-size: 14px;
 }
 
@@ -2527,51 +2724,6 @@ nav .cart {
     border: none;
     border-radius: 7px;
     font-size: 15px;
-    font-size: 14px;
-}
-
-.input-box button {
-    border: none;
-    background: transparent;
-    cursor: pointer;
-    color: #454B2C;
-    font-size: 17px;
-}
-
-
-.options {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 20px 0 25px;
-    font-size: 13px;
-}
-
-.remember {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.remember input {
-    accent-color: #454B2C;
-}
-
-.options a {
-    color: #626B3D;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-
-.login-button {
-    width: 100%;
-    padding: 14px;
-    background-color: #454B2C;
-    color: white;
-    border: none;
-    border-radius: 7px;
-    font-size: 16px;
     font-weight: bold;
     cursor: pointer;
 }
@@ -2589,20 +2741,6 @@ nav .cart {
 
 .login-link a {
     color: #747B4B;
-}
-.login-button:hover {
-    background-color: #687346;
-}
-
-
-
-.register-text {
-    margin-top: 22px;
-    font-size: 14px;
-}
-
-.register-text a {
-    color: #687346;
     font-weight: bold;
     text-decoration: none;
     margin-left: 5px;
@@ -2627,66 +2765,60 @@ nav .cart {
     }
 
 }
-.register-text a:hover {
+
+
+.register-page {
+    background: linear-gradient(
+        135deg,
+        #E9EBD9,
+        #D9DEC5,
+        #E9EBD9
+    );
+}
+
+.register-container {
+    max-width: 490px;
+    padding: 38px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(65, 72, 45, 0.10);
+}
+
+.register-container h1 {
+    font-size: 33px;
+}
+
+.register-container h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 2px;
+    background-color: #747B4B;
+    margin: 13px auto 0;
+}
+
+.register-input {
+    padding: 14px;
+    transition: 0.3s;
+}
+
+.register-input:focus-within {
+    border-color: #747B4B;
+    background-color: #F3F4E9;
+    box-shadow: 0 0 5px rgba(116, 123, 75, 0.15);
+}
+
+.register-button {
+    padding: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.register-button:hover {
+    background-color: #747B4B;
+    transform: translateY(-2px);
+}
+
+.terms-section a {
+    color: #747B4B;
     text-decoration: underline;
 }
-
-
-#message {
-    margin-top: 15px;
-    font-size: 14px;
-    color: #454B2C;
-}
-
-
-footer {
-    background-color: #454B2C;
-    color: white;
-    padding: 15px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 12px;
-}
-
-.social {
-    display: flex;
-    gap: 15px;
-}
-
-.social a {
-    color: white;
-    font-size: 19px;
-    text-decoration: none;
-}
-
-
-@media screen and (max-width: 650px) {
-
-    .nav-menu {
-        gap: 12px;
-        flex-wrap: wrap;
-    }
-
-    .nav-menu a {
-        font-size: 12px;
-    }
-
-    .login-box {
-        padding: 25px 18px;
-    }
-
-    .login-box h1 {
-        font-size: 27px;
-    }
-
-    .options {
-        font-size: 11px;
-    }
-
-    footer {
-        flex-direction: column;
-        gap: 10px;
-    }
-}
-
