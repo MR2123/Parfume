@@ -1881,6 +1881,9 @@ main {
     max-width: 420px;
     height: 270px;
 }
+
+
+
 /*kodi i contact*/
 
 .contact-page {
@@ -2238,6 +2241,36 @@ nav ul li:last-child {
     display: flex;
     align-items: center;
     gap: 6px;
+/* Kodi i login page*/
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F1E8;
+    color: #222;
+}
+
+
+header {
+    background-color: #454B2C;
+    color: white;
+    padding: 12px 25px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 24px;
+    margin-right: 5px;
 }
 
 
@@ -2299,6 +2332,40 @@ nav .cart {
 
 .register-page {
     min-height: 650px;
+    background-color: #FFFFFF;
+    padding: 15px;
+    border-bottom: 1px solid #E3DFD2;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-menu a:hover,
+.nav-menu .active {
+    color: #747C4A;
+    border-bottom: 2px solid #747C4A;
+    padding-bottom: 7px;
+}
+
+.nav-menu .cart {
+    font-size: 22px;
+    color: #454B2C;
+}
+
+
+.login-section {
+    min-height: 590px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -2352,6 +2419,56 @@ nav .cart {
 }
 
 .register-input input {
+
+    background: linear-gradient(
+        135deg,
+        #F4F1E8,
+        #E7E5D5,
+        #F7F5EF
+    );
+}
+
+
+.login-box {
+    width: 100%;
+    max-width: 540px;
+    background-color: rgba(255, 255, 255, 0.65);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(69, 75, 44, 0.08);
+}
+
+.login-box h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #454B2C;
+}
+
+.welcome {
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #D9D6C8;
+    border-radius: 7px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: #FAF9F5;
+}
+
+.input-box span {
+    margin-right: 12px;
+    font-size: 17px;
+    color: #454B2C;
+}
+
+.input-box input {
     width: 100%;
     border: none;
     outline: none;
@@ -2410,6 +2527,51 @@ nav .cart {
     border: none;
     border-radius: 7px;
     font-size: 15px;
+    font-size: 14px;
+}
+
+.input-box button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #454B2C;
+    font-size: 17px;
+}
+
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 25px;
+    font-size: 13px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remember input {
+    accent-color: #454B2C;
+}
+
+.options a {
+    color: #626B3D;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+.login-button {
+    width: 100%;
+    padding: 14px;
+    background-color: #454B2C;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
     font-weight: bold;
     cursor: pointer;
 }
@@ -2427,6 +2589,20 @@ nav .cart {
 
 .login-link a {
     color: #747B4B;
+}
+.login-button:hover {
+    background-color: #687346;
+}
+
+
+
+.register-text {
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #687346;
     font-weight: bold;
     text-decoration: none;
     margin-left: 5px;
@@ -2451,3 +2627,66 @@ nav .cart {
     }
 
 }
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #454B2C;
+}
+
+
+footer {
+    background-color: #454B2C;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    color: white;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+
+@media screen and (max-width: 650px) {
+
+    .nav-menu {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .nav-menu a {
+        font-size: 12px;
+    }
+
+    .login-box {
+        padding: 25px 18px;
+    }
+
+    .login-box h1 {
+        font-size: 27px;
+    }
+
+    .options {
+        font-size: 11px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
