@@ -1880,6 +1880,7 @@ main {
     width: 100%;
     max-width: 420px;
     height: 270px;
+}
 /*kodi i contact*/
 
 .contact-page {
@@ -2205,4 +2206,248 @@ footer {
     .contact-form-section {
         max-width: 100%;
     }
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    width: 100%;
+}
+
+nav ul li a {
+    font-size: 16px;
+    font-weight: 600;
+    color: #41482D;
+}
+
+nav ul li a:hover {
+    color: #747B4B;
+}
+
+nav .bi-cart,
+nav .bi-cart3,
+nav .bi-cart-fill {
+    font-size: 22px;
+    color: #41482D;
+}
+
+nav ul li:last-child {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+nav .nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin: 0 auto;
+}
+
+nav .nav-links a {
+    font-size: 16px;
+    font-weight: 600;
+    color: #41482D;
+    text-decoration: none;
+}
+
+nav .nav-links a:hover,
+nav .nav-links a.active {
+    color: #747B4B;
+}
+
+nav .small-icon {
+    position: absolute;
+    left: 30px;
+}
+
+nav .cart {
+    position: absolute;
+    right: 30px;
+    font-size: 25px;
+    color: #41482D;
+}
+
+@media screen and (max-width: 700px) {
+    nav .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    nav .nav-links a {
+        font-size: 14px;
+    }
+}
+
+
+
+/*kodi i register */
+
+
+.register-page {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #E9EBD9;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background-color: #F3F4E9;
+    border: 1px solid #D9DEC5;
+    border-radius: 12px;
+}
+
+.register-container h1 {
+    text-align: center;
+    color: black;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: black;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.register-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #E9EBD9;
+    border: 1px solid #D9DEC5;
+    border-radius: 7px;
+    padding: 12px;
+}
+
+.register-input i {
+    color: black;
+    font-size: 17px;
+}
+
+.register-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: black;
+    font-size: 14px;
+}
+
+.register-input:focus-within {
+    border-color: #747B4B;
+}
+
+.gender-section {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 5px;
+    color: black;
+    font-size: 14px;
+}
+
+.gender-section label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.gender-section input {
+    accent-color: #747B4B;
+}
+
+.terms-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+    color: #41482D;
+    font-size: 13px;
+}
+
+.terms-section input {
+    accent-color: #747B4B;
+}
+
+.terms-section a {
+    color: #747B4B;
+    font-weight: bold;
+}
+
+.register-button {
+    width: 100%;
+    padding: 13px;
+    background-color: #41482D;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-button:hover {
+    background-color: #747B4B;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    color: #41482D;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #747B4B;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 500px) {
+
+    .register-container {
+        padding: 25px 18px;
+    }
+
+    .gender-section {
+        gap: 9px;
+    }
+
+    .register-container h1 {
+        font-size: 26px;
+    }
+
 }
