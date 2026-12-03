@@ -472,3 +472,45 @@ function addProductToCart() {
     alert(quantity + " " + selectedProduct.name + " added to cart!");
 
 }
+
+
+// Kodi i faqes login
+
+let password = document.getElementById("password");
+let showPassword = document.getElementById("showPassword");
+
+showPassword.addEventListener("click", function() {
+
+    if (password.type === "password") {
+        password.type = "text";
+    } else {
+        password.type = "password";
+    }
+
+});
+
+
+// Login Form
+
+let loginForm = document.getElementById("loginForm");
+
+loginForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let email = document.getElementById("email").value;
+    let passwordValue = password.value;
+
+    let message = document.getElementById("message");
+
+    if (email === "" || passwordValue === "") {
+
+        message.innerHTML = "Please complete all fields.";
+
+    } else {
+
+        message.innerHTML = "Login form submitted successfully!";
+
+    }
+
+});
