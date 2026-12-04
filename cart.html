@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Perfume.Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="top-header">
+        <div class="logo">
+            <i class="fa-solid fa-spray-can-sparkles"></i>
+            <span>Perfume.Shop</span>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <a href="index.html"><i class="fa-solid fa-house"></i></a>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html" class="active cart-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">2</span>
+        </a>
+    </nav>
+
+    <!-- Main Cart Section -->
+    <main class="cart-page">
+
+        <h1>Your Cart</h1>
+
+        <section class="cart-container">
+
+            <!-- First Product -->
+            <div class="cart-items" id="cart-items">
+
+                <div class="cart-item" data-price="119">
+
+                    <div class="product-info">
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=300&q=80" alt="Dior Sauvage">
+
+                        <div class="product-text">
+                            <h3>Dior Sauvage</h3>
+                            <p>€119.00</p>
+                        </div>
+                    </div>
+
+                    <div class="item-actions">
+
+                        <div class="quantity-control">
+                            <button class="quantity-btn minus">−</button>
+                            <span class="quantity">1</span>
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+
+                        <button class="remove-btn">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- Second Product -->
+                <div class="cart-item" data-price="129">
+
+                    <div class="product-info">
+                        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=300&q=80" alt="Chanel No.5">
+
+                        <div class="product-text">
+                            <h3>Chanel No.5</h3>
+                            <p>€129.00</p>
+                        </div>
+                    </div>
+
+                    <div class="item-actions">
+
+                        <div class="quantity-control">
+                            <button class="quantity-btn minus">−</button>
+                            <span class="quantity">1</span>
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+
+                        <button class="remove-btn">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Empty Cart -->
+            <div class="empty-cart" id="empty-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <h2>Your cart is empty</h2>
+                <p>You have not added any products yet.</p>
+                <a href="shop.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary" id="cart-summary">
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="subtotal">€248.00</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <strong id="delivery">€5.00</strong>
+                </div>
+
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <strong id="total">€253.00</strong>
+                </div>
+
+                <button class="checkout-btn" id="checkout-btn">
+                    Proceed to Checkout
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>© 2025 Perfume.Shop. All rights reserved.</p>
+
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

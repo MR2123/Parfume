@@ -514,3 +514,144 @@ loginForm.addEventListener("submit", function(event) {
     }
 
 });
+
+//Kodi i your cart
+
+// Get cart elements
+const cartItems = document.getElementById("cart-items");
+const subtotalText = document.getElementById("subtotal");
+const deliveryText = document.getElementById("delivery");
+const totalText = document.getElementById("total");
+const cartCount = document.getElementById("cart-count");
+
+const cartSummary = document.getElementById("cart-summary");
+const emptyCart = document.getElementById("empty-cart");
+
+const deliveryPrice = 5;
+
+// Calculate the prices
+function updateCart() {
+
+    const products = document.querySelectorAll(".cart-item");
+
+    let subtotal = 0;
+    let numberOfProducts = 0;
+
+    products.forEach(function(product) {
+
+        const price = Number(product.getAttribute("data-price"));
+
+        const quantity = Number(
+            product.querySelector(".quantity").textContent
+        );
+
+        subtotal = subtotal + (price * quantity);
+
+        numberOfProducts = numberOfProducts + quantity;
+
+    });
+
+    const delivery = products.length > 0 ? deliveryPrice : 0;
+
+    const total = subtotal + delivery;
+
+    subtotalText.textContent = "€" + subtotal.toFixed(2);
+
+    deliveryText.textContent = "€" + delivery.toFixed(2);
+
+    totalText.textContent = "€" + total.toFixed(2);
+
+    cartCount.textContent = numberOfProducts;
+
+    // Check if the cart is empty
+    if (products.length === 0) {
+
+        cartSummary.style.display = "none";
+
+        emptyCart.style.display = "block";
+
+        cartCount.style.display = "none";
+
+    } else {
+
+        cartSummary.style.display = "block";
+
+        emptyCart.style.display = "none";
+
+        cartCount.style.display = "flex";
+
+    }
+}
+
+// Change quantity and remove products
+cartItems.addEventListener("click", function(event) {
+
+    const clickedButton = event.target.closest("button");
+
+    if (clickedButton === null) {
+        return;
+    }
+
+    const cartItem = clickedButton.closest(".cart-item");
+
+    // Increase quantity
+    if (clickedButton.classList.contains("plus")) {
+
+        const quantityElement = cartItem.querySelector(".quantity");
+
+        let quantity = Number(quantityElement.textContent);
+
+        quantity = quantity + 1;
+
+        quantityElement.textContent = quantity;
+
+    }
+
+    // Decrease quantity
+    if (clickedButton.classList.contains("minus")) {
+
+        const quantityElement = cartItem.querySelector(".quantity");
+
+        let quantity = Number(quantityElement.textContent);
+
+        if (quantity > 1) {
+
+            quantity = quantity - 1;
+
+            quantityElement.textContent = quantity;
+
+        }
+
+    }
+
+    // Remove product
+    if (clickedButton.classList.contains("remove-btn")) {
+
+        cartItem.remove();
+
+    }
+
+    updateCart();
+
+});
+
+// Checkout button
+document.getElementById("checkout-btn").addEventListener("click", function() {
+
+    const products = document.querySelectorAll(".cart-item");
+
+    if (products.length === 0) {
+
+        alert("Your cart is empty.");
+
+    } else {
+
+        window.location.href = "checkout.html";
+
+    }
+
+});
+
+// Update cart when page opens
+updateCart();
+

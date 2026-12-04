@@ -2822,3 +2822,369 @@ main.login-section {
     color: #747B4B;
     text-decoration: underline;
 }
+
+/* Kodi i your card */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f4ed;
+    color: #24251c;
+}
+
+/* Header */
+.top-header {
+    width: 100%;
+    height: 48px;
+    background-color: #39432b;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* Navigation */
+.navigation {
+    min-height: 43px;
+    background-color: #fffefa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding: 8px 15px;
+    border-bottom: 1px solid #e5e2d7;
+}
+
+.navigation a {
+    color: #292b22;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #66764b;
+}
+
+.cart-link {
+    position: relative;
+    font-size: 17px !important;
+}
+
+#cart-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background-color: #66764b;
+    color: white;
+    font-size: 9px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Cart */
+.cart-page {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 28px 25px 35px;
+    flex: 1;
+}
+
+.cart-page h1 {
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    color: #303927;
+    margin-bottom: 24px;
+}
+
+.cart-container {
+    width: 100%;
+    background-color: #fffefa;
+    padding: 20px 25px 24px;
+    border-radius: 9px;
+    box-shadow: 0 3px 15px rgba(50, 55, 35, 0.08);
+}
+
+/* Products */
+.cart-item {
+    min-height: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 5px;
+    border-bottom: 1px solid #e9e7dd;
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.product-info img {
+    width: 75px;
+    height: 82px;
+    object-fit: contain;
+    background-color: #f2f1e9;
+    border-radius: 6px;
+}
+
+.product-text h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+    color: #292d21;
+}
+
+.product-text p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #3d4630;
+}
+
+/* Quantity Buttons */
+.item-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-width: 88px;
+    height: 31px;
+    border: 1px solid #deded2;
+    border-radius: 5px;
+    background-color: #fbfaf5;
+}
+
+.quantity {
+    font-size: 13px;
+    min-width: 10px;
+    text-align: center;
+}
+
+.quantity-btn {
+    border: none;
+    background: none;
+    color: #596644;
+    font-size: 19px;
+    cursor: pointer;
+    padding: 2px;
+}
+
+.quantity-btn:hover {
+    color: #303927;
+}
+
+/* Remove Button */
+.remove-btn {
+    border: none;
+    background: none;
+    color: #69764f;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 7px;
+}
+
+.remove-btn:hover {
+    color: #9b493e;
+}
+
+/* Price Summary */
+.cart-summary {
+    padding-top: 19px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4px;
+    font-size: 14px;
+}
+
+.summary-row strong {
+    font-size: 14px;
+    color: #303927;
+}
+
+.total-row {
+    border-top: 1px solid #e5e3d9;
+    margin-top: 6px;
+    padding-top: 15px;
+    font-size: 17px;
+}
+
+.total-row strong {
+    font-size: 18px;
+}
+
+/* Checkout Button */
+.checkout-btn {
+    width: 100%;
+    height: 45px;
+    margin-top: 17px;
+    border: none;
+    border-radius: 6px;
+    background-color: #39432b;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.checkout-btn i {
+    margin-left: 7px;
+}
+
+.checkout-btn:hover {
+    background-color: #596644;
+}
+
+/* Empty Cart */
+.empty-cart {
+    display: none;
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.empty-cart i {
+    color: #71805a;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.empty-cart h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 8px;
+}
+
+.empty-cart p {
+    color: #77786e;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.continue-shopping {
+    display: inline-block;
+    background-color: #39432b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    min-height: 42px;
+    background-color: #39432b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 25px;
+    font-size: 11px;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    .navigation {
+        gap: 13px;
+        flex-wrap: wrap;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .cart-page {
+        padding: 25px 12px;
+    }
+
+    .cart-container {
+        padding: 15px;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+    }
+
+    .product-info {
+        gap: 10px;
+    }
+
+    .product-info img {
+        width: 58px;
+        height: 70px;
+    }
+
+    .product-text h3 {
+        font-size: 13px;
+    }
+
+    .product-text p {
+        font-size: 12px;
+    }
+
+    .item-actions {
+        gap: 5px;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .quantity-control {
+        gap: 9px;
+        min-width: 78px;
+    }
+
+    .footer {
+        gap: 10px;
+        padding: 10px 13px;
+        font-size: 9px;
+    }
+}
+
