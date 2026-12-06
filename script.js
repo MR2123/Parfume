@@ -95,8 +95,8 @@ if (filterForm && priceRange) {
 
         noResults.style.display =
             visibleProducts === 0 ? "block" : "none";
-        
-                let allProductsButton = document.getElementById("all-products");
+        }
+        let allProductsButton = document.getElementById("all-products");
 
     if (allProductsButton) {
         allProductsButton.addEventListener("click", function () {
@@ -121,7 +121,6 @@ if (filterForm && priceRange) {
         });
     }
         
-    }
 
     if (priceValue) {
         priceRange.addEventListener("input", function () {
@@ -196,21 +195,10 @@ if (filterForm && priceRange) {
 });
 
 
+
 /*product details*/
 
 
-let quantity = 1;
-
-function changeQuantity(number) {
-
-    quantity = quantity + number;
-
-    if (quantity < 1) {
-        quantity = 1;
-    }
-
-    document.getElementById("quantity").innerText = quantity;
-}
 
 function toggleHeart(button) {
 
@@ -222,27 +210,8 @@ function toggleHeart(button) {
     }
 }
 
-function showTab(tabName, button) {
 
-    let contents = document.querySelectorAll(".tab-content");
-    let tabs = document.querySelectorAll(".tab");
 
-    contents.forEach(function(content) {
-        content.style.display = "none";
-    });
-
-    tabs.forEach(function(tab) {
-        tab.classList.remove("active");
-    });
-
-    document.getElementById(tabName).style.display = "block";
-
-    button.classList.add("active");
-}
-
-function addToCart() {
-    alert(quantity + " Dior Sauvage added to cart!");
-}
 
 
 function changeQuantity(number) {
@@ -459,7 +428,7 @@ if (productNameElement) {
 }
 
 
-// Quantity
+
 
 function changeQuantity(number) {
 
@@ -478,7 +447,7 @@ function changeQuantity(number) {
 }
 
 
-// Tabs
+
 
 function showTab(tabName, button) {
 
@@ -499,21 +468,6 @@ function showTab(tabName, button) {
 
 }
 
-
-// Favorite
-
-function toggleFavorite(button) {
-
-    if (button.innerText == "♡") {
-        button.innerText = "♥";
-    } else {
-        button.innerText = "♡";
-    }
-
-}
-
-
-// Add to Cart
 
 
 function addProductToCart() {
@@ -560,16 +514,14 @@ function addProductToCart() {
 }
 
 
-// Kodi i faqes login
-
 // Kodi i faqes Login
 
 let password = document.getElementById("password");
-let showPassword = document.getElementById("showPassword");
+let showPasswordButton = document.getElementById("showPassword");
 
-if (password && showPassword) {
+if (password && showPasswordButton) {
 
-    showPassword.addEventListener("click", function() {
+    showPasswordButton.addEventListener("click", function() {
 
         if (password.type === "password") {
             password.type = "text";
@@ -582,7 +534,6 @@ if (password && showPassword) {
 }
 
 
-// Login Form
 
 let loginForm = document.getElementById("loginForm");
 
@@ -769,3 +720,85 @@ function checkout() {
 
 displayCart();
 
+
+function showPassword(id) {
+    let password = document.getElementById(id);
+
+    if (password.type == "password") {
+        password.type = "text";
+    } else {
+        password.type = "password";
+    }
+}
+
+
+
+/* kodi i slider*/
+
+
+/* PERFUME COLLECTION SLIDER */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    let slides = document.querySelectorAll(".perfume-slide");
+    let dots = document.querySelectorAll(".perfume-dot");
+
+    let nextButton = document.querySelector(".perfume-next");
+    let prevButton = document.querySelector(".perfume-prev");
+
+    if (slides.length > 0) {
+
+        let currentSlide = 0;
+
+        function showSlide(index) {
+
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].classList.remove("active");
+                dots[i].classList.remove("active");
+            }
+
+            currentSlide = index;
+
+            slides[currentSlide].classList.add("active");
+            dots[currentSlide].classList.add("active");
+        }
+
+        nextButton.addEventListener("click", function () {
+            currentSlide++;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+
+            showSlide(currentSlide);
+        });
+
+        prevButton.addEventListener("click", function () {
+            currentSlide--;
+
+            if (currentSlide < 0) {
+                currentSlide = slides.length - 1;
+            }
+
+            showSlide(currentSlide);
+        });
+
+        for (let i = 0; i < dots.length; i++) {
+            dots[i].addEventListener("click", function () {
+                showSlide(i);
+            });
+        }
+
+        setInterval(function () {
+            currentSlide++;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+
+            showSlide(currentSlide);
+
+        }, 5000);
+    }
+
+});
