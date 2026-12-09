@@ -440,7 +440,7 @@ nav {
     }
 
 
-    /* FEATURED */
+    
 
     .featured {
         padding: 10px 7px 18px;
@@ -832,7 +832,6 @@ nav {
     color: white;
 }
 
-/* tabs section */
 
 .product-tabs {
     max-width: 850px;
@@ -1759,7 +1758,6 @@ header {
     margin-right: 5px;
 }
 
-/* navigation */
 nav {
     height: 45px;
     background-color: #E9EBD9;
@@ -1810,7 +1808,7 @@ nav {
     color: #39432b;
 }
 
-/* main content */
+
 main {
     max-width: 1200px;
     width: 100%;
@@ -1818,7 +1816,7 @@ main {
     padding: 45px 35px 35px;
 }
 
-/* about section */
+
 .about-section {
     display: flex;
     justify-content: space-between;
@@ -1853,7 +1851,7 @@ main {
     color: #292b20;
 }
 
-/* perfume image */
+
 .about-image {
     flex: 1;
     display: flex;
@@ -1868,8 +1866,6 @@ main {
 }
 
 
-
-/*kodi i contact*/
 
 .contact-page {
     width: 100%;
@@ -1935,7 +1931,7 @@ main {
     border-radius: 12px;
 }
 
-/* services section */
+
 .services {
     display: flex;
     justify-content: space-between;
@@ -2004,7 +2000,7 @@ footer {
     color: #d6dfbd;
 }
 
-/* tablet design */
+
 @media (max-width: 900px) {
 
     .nav-links {
@@ -2280,8 +2276,6 @@ nav .cart {
     }
 }
 
-
-/* Kodi i login page*/
 
 
 body {
@@ -2588,8 +2582,6 @@ main.login-section {
 }
 
 
-
-/*kodi i register */
 
 .register-page {
     min-height: 650px;

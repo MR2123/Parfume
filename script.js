@@ -736,7 +736,6 @@ function showPassword(id) {
 /* kodi i slider*/
 
 
-/* PERFUME COLLECTION SLIDER */
 
 document.addEventListener("DOMContentLoaded", function () {
 
