@@ -213,36 +213,39 @@ function toggleHeart(button) {
 
 
 
-
 function changeQuantity(number) {
+
     let quantity = document.getElementById("quantity");
 
-    let currentQuantity = Number(quantity.innerText);
+    let numberNow = Number(quantity.innerText);
 
-    currentQuantity = currentQuantity + number;
+    numberNow = numberNow + number;
 
-    if (currentQuantity < 1) {
-        currentQuantity = 1;
+    if (numberNow < 1) {
+        numberNow = 1;
     }
 
-    quantity.innerText = currentQuantity;
+    quantity.innerText = numberNow;
+
 }
 
 function showTab(tabName, button) {
+
     let contents = document.querySelectorAll(".tab-content");
     let buttons = document.querySelectorAll(".tab");
 
-    contents.forEach(function(content) {
-        content.style.display = "none";
-    });
+    for (let i = 0; i < contents.length; i++) {
+        contents[i].style.display = "none";
+    }
 
-    buttons.forEach(function(btn) {
-        btn.classList.remove("active");
-    });
+    for (let i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("active");
+    }
 
     document.getElementById(tabName).style.display = "block";
 
     button.classList.add("active");
+
 }
 
 
@@ -515,40 +518,38 @@ function addProductToCart() {
 
 
 // Kodi i faqes Login
-
 let password = document.getElementById("password");
-let showPasswordButton = document.getElementById("showPassword");
+let showButton = document.getElementById("showPassword");
 
-if (password && showPasswordButton) {
+if (password && showButton) {
 
-    showPasswordButton.addEventListener("click", function() {
+    showButton.onclick = function() {
 
-        if (password.type === "password") {
+        if (password.type == "password") {
             password.type = "text";
         } else {
             password.type = "password";
         }
 
-    });
+    };
 
 }
-
 
 
 let loginForm = document.getElementById("loginForm");
 
 if (loginForm) {
 
-    loginForm.addEventListener("submit", function(event) {
+    loginForm.onsubmit = function(event) {
 
         event.preventDefault();
 
         let email = document.getElementById("email").value;
-        let passwordValue = password.value;
+        let pass = password.value;
 
         let message = document.getElementById("message");
 
-        if (email === "" || passwordValue === "") {
+        if (email == "" || pass == "") {
 
             message.innerHTML = "Please complete all fields.";
 
@@ -558,13 +559,11 @@ if (loginForm) {
 
         }
 
-    });
+    };
 
 }
 
-
 //Kodi i your cart
-
 
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
@@ -581,34 +580,34 @@ function displayCart() {
 
     cartItems.innerHTML = "";
 
-    let totalQuantity = 0;
+    let quantity = 0;
     let subtotal = 0;
 
     for (let i = 0; i < cart.length; i++) {
 
-        let item = cart[i];
+        let product = cart[i];
 
-        totalQuantity += item.quantity;
-        subtotal += item.price * item.quantity;
+        quantity = quantity + product.quantity;
+        subtotal = subtotal + product.price * product.quantity;
 
-        let product = document.createElement("div");
-        product.className = "cart-item";
+        let div = document.createElement("div");
+        div.className = "cart-item";
 
         let info = document.createElement("div");
         info.className = "product-info";
 
         let image = document.createElement("img");
-        image.src = item.image;
-        image.alt = item.name;
+        image.src = product.image;
+        image.alt = product.name;
 
         let text = document.createElement("div");
         text.className = "product-text";
 
         let name = document.createElement("h3");
-        name.innerText = item.name;
+        name.innerText = product.name;
 
         let price = document.createElement("p");
-        price.innerText = "€" + item.price.toFixed(2);
+        price.innerText = "€" + product.price.toFixed(2);
 
         text.appendChild(name);
         text.appendChild(price);
@@ -616,59 +615,62 @@ function displayCart() {
         info.appendChild(image);
         info.appendChild(text);
 
-        let actions = document.createElement("div");
-        actions.className = "item-actions";
+        let buttons = document.createElement("div");
+        buttons.className = "item-actions";
 
-        let quantityControl = document.createElement("div");
-        quantityControl.className = "quantity-control";
+        let quantityButtons = document.createElement("div");
+        quantityButtons.className = "quantity-control";
 
         let minus = document.createElement("button");
         minus.innerText = "−";
         minus.className = "quantity-btn";
+
         minus.onclick = function() {
             changeCartQuantity(i, -1);
         };
 
-        let quantity = document.createElement("span");
-        quantity.className = "quantity";
-        quantity.innerText = item.quantity;
+        let number = document.createElement("span");
+        number.className = "quantity";
+        number.innerText = product.quantity;
 
         let plus = document.createElement("button");
         plus.innerText = "+";
         plus.className = "quantity-btn";
+
         plus.onclick = function() {
             changeCartQuantity(i, 1);
         };
 
-        quantityControl.appendChild(minus);
-        quantityControl.appendChild(quantity);
-        quantityControl.appendChild(plus);
+        quantityButtons.appendChild(minus);
+        quantityButtons.appendChild(number);
+        quantityButtons.appendChild(plus);
 
-        let itemTotal = document.createElement("span");
-        itemTotal.className = "item-total";
-        itemTotal.innerText = "€" + (item.price * item.quantity).toFixed(2);
+        let totalPrice = document.createElement("span");
+        totalPrice.className = "item-total";
+        totalPrice.innerText = "€" + (product.price * product.quantity).toFixed(2);
 
         let remove = document.createElement("button");
         remove.className = "remove-btn";
         remove.innerText = "🗑";
+
         remove.onclick = function() {
             removeItem(i);
         };
 
-        actions.appendChild(quantityControl);
-        actions.appendChild(itemTotal);
-        actions.appendChild(remove);
+        buttons.appendChild(quantityButtons);
+        buttons.appendChild(totalPrice);
+        buttons.appendChild(remove);
 
-        product.appendChild(info);
-        product.appendChild(actions);
+        div.appendChild(info);
+        div.appendChild(buttons);
 
-        cartItems.appendChild(product);
+        cartItems.appendChild(div);
     }
 
     let cartCount = document.getElementById("cart-count");
 
     if (cartCount) {
-        cartCount.innerText = totalQuantity;
+        cartCount.innerText = quantity;
     }
 
     if (cart.length === 0) {
@@ -679,7 +681,12 @@ function displayCart() {
         cartSummary.style.display = "block";
     }
 
-    let delivery = cart.length > 0 ? 5 : 0;
+    let delivery = 0;
+
+    if (cart.length > 0) {
+        delivery = 5;
+    }
+
     let total = subtotal + delivery;
 
     document.getElementById("subtotal").innerText = "€" + subtotal.toFixed(2);
@@ -687,9 +694,10 @@ function displayCart() {
     document.getElementById("total").innerText = "€" + total.toFixed(2);
 }
 
+
 function changeCartQuantity(index, number) {
 
-    cart[index].quantity += number;
+    cart[index].quantity = cart[index].quantity + number;
 
     if (cart[index].quantity < 1) {
         cart[index].quantity = 1;
@@ -700,6 +708,7 @@ function changeCartQuantity(index, number) {
     displayCart();
 }
 
+
 function removeItem(index) {
 
     cart.splice(index, 1);
@@ -708,6 +717,7 @@ function removeItem(index) {
 
     displayCart();
 }
+
 
 function checkout() {
 
@@ -718,10 +728,12 @@ function checkout() {
     }
 }
 
+
 displayCart();
 
 
 function showPassword(id) {
+
     let password = document.getElementById(id);
 
     if (password.type == "password") {
@@ -732,72 +744,71 @@ function showPassword(id) {
 }
 
 
-
 /* kodi i slider*/
 
+let slides = document.querySelectorAll(".perfume-slide");
+let dots = document.querySelectorAll(".perfume-dot");
 
+let currentSlide = 0;
 
-document.addEventListener("DOMContentLoaded", function () {
+function showSlide(number) {
 
-    let slides = document.querySelectorAll(".perfume-slide");
-    let dots = document.querySelectorAll(".perfume-dot");
-
-    let nextButton = document.querySelector(".perfume-next");
-    let prevButton = document.querySelector(".perfume-prev");
-
-    if (slides.length > 0) {
-
-        let currentSlide = 0;
-
-        function showSlide(index) {
-
-            for (let i = 0; i < slides.length; i++) {
-                slides[i].classList.remove("active");
-                dots[i].classList.remove("active");
-            }
-
-            currentSlide = index;
-
-            slides[currentSlide].classList.add("active");
-            dots[currentSlide].classList.add("active");
-        }
-
-        nextButton.addEventListener("click", function () {
-            currentSlide++;
-
-            if (currentSlide >= slides.length) {
-                currentSlide = 0;
-            }
-
-            showSlide(currentSlide);
-        });
-
-        prevButton.addEventListener("click", function () {
-            currentSlide--;
-
-            if (currentSlide < 0) {
-                currentSlide = slides.length - 1;
-            }
-
-            showSlide(currentSlide);
-        });
-
-        for (let i = 0; i < dots.length; i++) {
-            dots[i].addEventListener("click", function () {
-                showSlide(i);
-            });
-        }
-
-        setInterval(function () {
-            currentSlide++;
-
-            if (currentSlide >= slides.length) {
-                currentSlide = 0;
-            }
-
-            showSlide(currentSlide);
-
-        }, 5000);
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove("active");
+        dots[i].classList.remove("active");
     }
 
-});
+    currentSlide = number;
+
+    slides[currentSlide].classList.add("active");
+    dots[currentSlide].classList.add("active");
+}
+
+document.querySelector(".perfume-next").onclick = function() {
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    showSlide(currentSlide);
+};
+
+document.querySelector(".perfume-prev").onclick = function() {
+
+    currentSlide--;
+
+    if (currentSlide < 0) {
+        currentSlide = slides.length - 1;
+    }
+
+    showSlide(currentSlide);
+};
+
+for (let i = 0; i < dots.length; i++) {
+
+    dots[i].onclick = function() {
+        showSlide(i);
+    };
+
+}
+
+document.querySelector(".register-form").onsubmit = function(event) {
+
+    let password = document.getElementById("register-password").value;
+    let confirmPassword = document.getElementById("confirm-password").value;
+
+    if (password != confirmPassword) {
+
+        alert("Password-at nuk jane te njejte!");
+        event.preventDefault();
+
+    } else {
+
+        alert("Regjistrimi u krye me sukses!");
+        event.preventDefault();
+
+    }
+
+};
