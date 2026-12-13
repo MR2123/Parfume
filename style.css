@@ -478,7 +478,7 @@ nav {
     }
 
 
-    /* FOOTER */
+    
 
     footer {
         min-height: 42px;
@@ -1973,7 +1973,7 @@ main {
     color: #292b20;
 }
 
-/* footer */
+
 footer {
     background-color: #39432b;
     color: white;
@@ -3570,7 +3570,7 @@ body {
 }
 
 
-/* TABLET */
+
 
 @media screen and (max-width: 900px) {
 
